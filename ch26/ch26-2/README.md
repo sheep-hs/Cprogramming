@@ -6,6 +6,7 @@
 
 ```
 ## 실행결과
+<img width="391" height="102" alt="26-2-1" src="https://github.com/user-attachments/assets/0183fba7-6420-426a-bf2d-16ad0d69b64b" />
 
 -------------
 # 실습과제 2
@@ -16,19 +17,21 @@
 ---------------
 # 실습과제 3
 ## #if ~ #elif ~ #endif 지시자를 사용하는 구체적인 사례를 설명하라.
-
+#if ~ #elif ~ #endif 지시자 조건식의 결과에 따라 해당 조건에 맞는 코드만 선택적으로 컴파일하는 전처리기 지시자이다. 예를 들어 프로그램 버전에 따라 서로 다른 메시지를 출력하도록 사용할 수 있다.
 ## 작성한 코드 설명
 ```
 
 ```
 ## 실행결과
+<img width="442" height="101" alt="26-2-3" src="https://github.com/user-attachments/assets/98aac756-50e7-4680-b0f2-3c594dbbc5e4" />
 
 ----------------
 # 실습과제 4
 ## #ifdef ~ #endif 지시자를 사용하는 구체적인 사례를 설명하라.
-
+#ifdef ~ #endif 지시자는 특정 매크로가 정의되어 있는지 확인하여 정의되어 있으면 해당 코드만 컴파일하는 조건부 컴파일 지시자이다. 예를 들어 디버깅 모드에서만 디버깅 메시지를 출력하도록 설정할 수 있다.
 ## 작성한 코드 설명
 ```
 
 ```
 ## 실행결과
+<img width="392" height="96" alt="26-2-4" src="https://github.com/user-attachments/assets/fe81ac82-2c7a-49b0-935d-f7bb0ce4e006" />
