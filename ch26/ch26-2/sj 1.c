@@ -7,7 +7,6 @@
 #define ADD(a, b) ((a) + (b))
 #define SQUARE(x) ((x) * (x))
 #define SUM_OF_SQUARES(a, b) ADD(SQUARE(a), SQUARE(b))
-
 int main(void) 
 {
     int result = SUM_OF_SQUARES(1 + 2, 3); 
